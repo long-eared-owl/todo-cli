@@ -4,7 +4,7 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
 
-    <groupId>com.agfa.orbis.modules.pas</groupId>
+    <groupId>com.mob</groupId>
     <artifactId>todo-cli</artifactId>
     <version>1.0-SNAPSHOT</version>
 
@@ -13,9 +13,6 @@
         <maven.compiler.target>21</maven.compiler.target>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 
-        <version.slf4j>2.1.0-alpha1</version.slf4j>
-        <version.velocity-engine-core>2.3.0.redhat-00009</version.velocity-engine-core>
-        <version.velocity-tools-generic>3.1</version.velocity-tools-generic>
         <version.commons-csv>1.11.0</version.commons-csv>
         <version.commons-cli>1.8.0</version.commons-cli>
         <version.commons-io>2.16.1</version.commons-io>
@@ -36,17 +33,23 @@
         <dependency>
             <groupId>org.slf4j</groupId>
             <artifactId>slf4j-api</artifactId>
-            <version>${version.slf4j}</version>
+            <version>2.0.17</version>
         </dependency>
         <dependency>
             <groupId>org.slf4j</groupId>
             <artifactId>slf4j-simple</artifactId>
-            <version>${version.slf4j}</version>
+            <version>2.0.17</version>
         </dependency>
         <dependency>
             <groupId>org.apache.commons</groupId>
             <artifactId>commons-text</artifactId>
             <version>1.10.0</version>
+        </dependency>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <scope>test</scope>
+            <version>4.13.1</version>
         </dependency>
     </dependencies>
 

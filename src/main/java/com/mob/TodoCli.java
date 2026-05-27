@@ -1,4 +1,4 @@
-package com.agfa.orbis.modules.pas;
+package com.mob;
 
 import org.apache.commons.cli.CommandLine;
 
